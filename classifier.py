@@ -5,7 +5,7 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.ensemble import RandomForestClassifier
 import joblib
 
-# ------------------ Feature Extraction ------------------ #
+# Feature Extraction #
 def extract_features(file_path, duration=5.0):
     """Extract audio features from a file."""
     try:
@@ -32,7 +32,7 @@ def extract_features(file_path, duration=5.0):
         print(f"Error extracting features: {str(e)}")
         return None
 
-# ------------------ Model Training ------------------ #
+#  Model Training #
 def train_model(real_dir, fake_dir):
     """Train a model on the audio data."""
     features = []
@@ -72,7 +72,7 @@ def train_model(real_dir, fake_dir):
     
     return model, scaler
 
-# ------------------ Prediction ------------------ #
+# Prediction #
 def analyze_audio(file_path):
     """Analyze a single audio file."""
     try:
